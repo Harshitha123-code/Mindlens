@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+streamlit
+gspread
+oauth2client
+joblib

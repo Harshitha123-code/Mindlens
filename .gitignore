@@ -1,0 +1,8 @@
+venv/
+token.json
+alerts/gmail_token.json
+alerts/gmail_oauth.json
+data_collection/oauth_credentials.json
+student_data.csv
+models/*.pkl
+Dev-repo/
